@@ -1,4 +1,4 @@
-# SQL-portfolio-project---data-cleaning-exploration-risk-analysis
+# SQL-portfolio-project
 # SQL Risk Analyst Portfolio
 
 Portfolio các project SQL phân tích rủi ro tín dụng, gồm 3 phần:
